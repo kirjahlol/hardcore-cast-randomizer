@@ -43,7 +43,8 @@ export const load: PageServerLoad = async ({ fetch }) => {
 		console.error('Error while fetching data from wiki:', error);
 		return {
 			members: [],
-			error: 'Could not load wiki category members.'
+			error: 'Could not load wiki category members.',
+			errorMsg: error
 		};
 	}
 };
