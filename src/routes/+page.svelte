@@ -270,7 +270,9 @@
 		</div>
 		{#if data.error}
 			<p class="text-center font-semibold text-ctp-red">{data.error}</p>
-			<p class="text-center font-semibold text-ctp-red">{data.errorMsg}</p>
+			{#if data.errorMsg}
+				<p class="text-center font-semibold text-ctp-red">{data.errorMsg}</p>
+			{/if}
 		{:else}
 			<p class="text-center">Click on the name of a person to go to their wiki page.</p>
 			{#key transitionKey}
